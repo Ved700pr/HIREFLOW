@@ -1,6 +1,6 @@
 # HireFlow architecture (Mermaid source)
 
-The picture is `architecture.png`. This is the same design as editable text; paste it into any Mermaid viewer.
+The picture is `architecture.png`. 
 
 ```mermaid
 flowchart LR
